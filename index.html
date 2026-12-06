@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OM Technology | AI, Automation, Websites & Apps</title>
+<meta name="description" content="OM Technology – AI solutions, automation, AI agents, websites, apps, games, AI video and learning programs. Shikohabad, Firozabad.">
+<meta property="og:title" content="OM Technology | Build Smarter. Automate Better. Grow Faster.">
+<meta property="og:description" content="AI solutions, automation, websites, apps and more.">
+<meta name="theme-color" content="#07080c">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500&display=swap">
+
+<style>
+:root{
+--bg:#07080c;
+--bg2:#0f1118;
+--card:rgba(255,255,255,.04);
+--line:rgba(255,255,255,.1);
+--tx:#eceef4;
+--mu:#a3a9b8;
+--gold:#d4af37;
+--blue:#3b9cff
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5.5vw,4rem)}
+h2{font-size:clamp(1.7rem,3.5vw,2.5rem)}
+h3{font-size:1.05rem}
+a{color:inherit}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+.top{background:linear-gradient(90deg,#8a6d12,var(--gold),#8a6d12);color:#14110a;text-align:center;font:600 .75rem Sora;letter-spacing:.12em;padding:7px 10px}
+header{position:sticky;top:0;z-index:30;background:rgba(7,8,12,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:6px;height:82px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.05rem Sora;margin-right:auto;letter-spacing:.04em}
+.logo b{color:var(--gold)}
+.links{display:flex;gap:2px}
+.links a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--mu);font-size:.9rem}
+.links a:hover{color:var(--tx);background:var(--card)}
+.cartb{background:none;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:8px 16px;font:600 .85rem Sora;cursor:pointer}
+#mb{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:8px 12px;font-size:1rem}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font:600 .88rem Sora;letter-spacing:.05em;text-decoration:none;border:1px solid var(--line);cursor:pointer;color:var(--tx);background:none;transition:.25s}
+.btn.p{background:linear-gradient(135deg,var(--gold),#f0d77a);color:#14110a;border:0}
+.btn.s{border-color:var(--blue);color:var(--blue)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,175,55,.2)}
+.tag{color:var(--gold);font:600 .78rem Sora;letter-spacing:.16em;text-transform:uppercase}
+.gold{background:linear-gradient(90deg,var(--gold),#f4e08e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{padding:70px 0 40px;position:relative}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero p{color:var(--mu);font-size:1.08rem;max-width:560px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero img{width:100%;max-width:460px;aspect-ratio:1;object-fit:cover;justify-self:center;border-radius:50%;border:3px solid rgba(212,175,55,.55);box-shadow:0 0 80px rgba(212,175,55,.3),0 0 120px rgba(59,156,255,.15)}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.chip b{display:block;font:600 .95rem Sora}
+.chip span{color:var(--mu);font-size:.85rem}
+section{padding:70px 0}
+.head{text-align:center;margin-bottom:30px}
+.head p{color:var(--mu);margin:0}
+.band{background:rgba(15,17,24,.8);border-block:1px solid var(--line)}
+.stage{perspective:1000px;height:280px;display:flex;justify-content:center;align-items:center;overflow:hidden}
+.ring{position:relative;width:150px;height:190px;transform-style:preserve-3d;animation:rot 26s linear infinite}
+.stage:hover .ring{animation-play-state:paused}
+.ring div{position:absolute;inset:0;border:1px solid rgba(212,175,55,.5);border-radius:16px;background:linear-gradient(160deg,#1a1c26,#0d0f14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;font:600 .8rem Sora;padding:8px;transform:rotateY(calc(var(--i)*60deg)) translateZ(250px)}
+.ring i{font-style:normal;font-size:2.2rem}
+@keyframes rot{to{transform:rotateY(-360deg)}}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--mu);border-radius:99px;padding:8px 20px;font:600 .82rem Sora;cursor:pointer}
+.tabs .on{background:var(--gold);color:#14110a;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.25s;display:flex;flex-direction:column}
+.card:hover{border-color:rgba(212,175,55,.55);transform:translateY(-4px)}
+.card .ic{font-size:2rem;margin-bottom:8px}
+.card p{color:var(--mu);font-size:.92rem;margin:0 0 14px;flex:1}
+.card button{align-self:flex-start;background:none;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:7px 16px;font:600 .78rem Sora;cursor:pointer}
+.card button.in{background:var(--gold);color:#14110a}
+.reel{aspect-ratio:9/12;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,#1b1d29,#0b0c11);display:flex;flex-direction:column;justify-content:flex-end;padding:18px;position:relative}
+.reel .pl{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(212,175,55,.9);color:#14110a;display:grid;place-items:center;font-size:1.3rem}
+.reel h3{font-size:.95rem}
+.reel a,.reel span{font:600 .75rem Sora;color:var(--blue);text-decoration:none}
+.reel span{color:var(--mu)}
+.note{text-align:center;color:var(--mu);font-size:.82rem;margin-top:16px}
+.banner{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;border:1px solid var(--line);border-radius:26px;padding:44px;background:var(--bg2)}
+.banner p{color:var(--mu)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.story p{color:var(--mu)}
+.mv{display:grid;gap:12px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal div{aspect-ratio:1;border-radius:18px;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(145deg,#171925,#0b0c11);font:600 .85rem Sora;text-align:center;padding:10px}
+.gal i{font-style:normal;font-size:2.4rem}
+.find{display:grid;grid-template-columns:1fr 1.2fr;gap:22px}
+.find .card p{flex:none;margin:6px 0}
+.find iframe{width:100%;min-height:340px;height:100%;border:0;border-radius:18px}
+footer{border-top:1px solid var(--line);text-align:center;padding:40px 20px 90px;color:var(--mu);font-size:.88rem}
+.fd{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fd .card{align-items:center;text-align:center}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:700 1.2rem Sora;color:#14110a;background:linear-gradient(135deg,var(--gold),#f0d77a);margin-bottom:10px}
+.fd small{color:var(--gold);font:600 .75rem Sora;letter-spacing:.1em;text-transform:uppercase}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;background:#25d366;color:#fff;text-decoration:none;font:600 .85rem Sora;padding:13px 20px;border-radius:99px}
+@media(max-width:860px){
+#mb{display:block}
+.links{display:none;position:absolute;top:82px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:10px 20px;border-bottom:1px solid var(--line)}
+.links.open{display:flex}
+.hero .w,.banner,.story,.find{grid-template-columns:1fr}
+.hero img{max-width:300px;order:-1}
+.chips,.gal{grid-template-columns:1fr 1fr}
+.ring{width:110px;height:150px}
+.ring div{transform:rotateY(calc(var(--i)*60deg)) translateZ(170px);font-size:.7rem}
+.stage{height:220px}
+.banner{padding:28px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+
+<body>
+
+<div class="top">
+  ✦ OM TECHNOLOGY · BUILD SMARTER. AUTOMATE BETTER. GROW FASTER. ✦
+</div>
+
+<header>
+  <div class="w">
+    <nav>
+      <a class="logo" href="#home">OM <b>TECHNOLOGY</b></a>
+
+      <button id="mb">☰</button>
+
+      <div class="links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#websites">Websites</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="cartb" id="openEnquiry">
+        Enquiry <span id="cnt">0</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="w">
+
+    <div>
+      <div class="tag">WELCOME TO OM TECHNOLOGY</div>
+
+      <h1>
+        Build Smarter.<br>
+        <span class="gold">Grow Faster.</span>
+      </h1>
+
+      <p>
+        We build modern websites, AI assistants, business automation
+        systems, mobile applications and digital solutions
+        that help businesses grow.
+      </p>
+
+      <div class="row">
+        <a href="#services" class="btn p">Explore Services</a>
+        <a href="#contact" class="btn s">Contact Us</a>
+      </div>
+
+      <div class="chips">
+        <div class="chip">
+          <b>AI Solutions</b>
+          <span>Smart Technology</span>
+        </div>
+
+        <div class="chip">
+          <b>Websites</b>
+          <span>Modern Designs</span>
+        </div>
+
+        <div class="chip">
+          <b>Automation</b>
+          <span>Save Time</span>
+        </div>
+
+        <div class="chip">
+          <b>Applications</b>
+          <span>Custom Apps</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="ring" id="ring">
+        <div style="--i:0"><i>🤖</i>AI Agents</div>
+        <div style="--i:1"><i>⚙️</i>Automation</div>
+        <div style="--i:2"><i>🌐</i>Websites</div>
+        <div style="--i:3"><i>📱</i>Apps</div>
+        <div style="--i:4"><i>🎮</i>Games</div>
+        <div style="--i:5"><i>🎓</i>Learning</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="band" id="services">
+  <div class="w">
+
+    <div class="head">
+      <div class="tag">WHAT WE DO</div>
+      <h2>Our <span class="gold">Services</span></h2>
+      <p>Technology solutions for modern businesses.</p>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <button class="on" data-f="all">All</button>
+      <button data-f="ai">AI & Agents</button>
+      <button data-f="bot">Chatbots</button>
+      <button data-f="auto">Automation</button>
+    </div>
+
+    <div class="grid" id="g1"></div>
+
+  </div>
+</section>
+
+<!-- WEBSITE SERVICES -->
+<section id="websites">
+  <div class="w">
+
+    <div class="head">
+      <div class="tag">DIGITAL DEVELOPMENT</div>
+      <h2>Websites & <span class="gold">Applications</span></h2>
+      <p>Professional digital experiences built for your business.</p>
+    </div>
+
+    <div class="grid" id="g2"></div>
+
+  </div>
+</section>
+
+<!-- CREATIVE SERVICES -->
+<section class="band">
+  <div class="w">
+
+    <div class="head">
+      <div class="tag">CREATIVE TECHNOLOGY</div>
+      <h2>Creative & <span class="gold">Learning</span></h2>
+      <p>Explore new possibilities with technology.</p>
+    </div>
+
+    <div class="grid" id="g3"></div>
+
+  </div>
+</section>
+
+<!-- WEBSITE BUILD SHOWCASE -->
+<section id="showcase">
+  <div class="w">
+
+    <div class="head">
+      <div class="tag">OUR RECENT WORK</div>
+      <h2>Website Build <span class="gold">Showcase</span></h2>
+      <p>Explore websites designed and developed by OM Technology.</p>
+    </div>
+
+    <div class="grid">
+
+      <!-- ARORA SWEETS -->
+      <div class="card">
+        <div class="ic">🍬</div>
+
+        <h3>Arora Sweets 2.0</h3>
+
+        <p>
+          A modern sweets business website with a premium
+          digital presentation.
+        </p>
+
+        <a
+          class="btn p"
+          href="https://veeryadu.github.io/Arora-Sweets-2.0/"
+          target="_blank"
+          rel="noopener"
+        >
+          Visit Website ↗
+        </a>
+      </div>
+
+      <!-- SHYAM CHHAPPAN BHOG -->
+      <div class="card">
+        <div class="ic">🍰</div>
+
+        <h3>Shyam's Chhappan Bhog 2.0</h3>
+
+        <p>
+          A sweets and namkeen business website
+          with a modern online presence.
+        </p>
+
+        <a
+          class="btn p"
+          href="https://veeryadu.github.io/shyam-chhappan-bhog-2.0/"
+          target="_blank"
+          rel="noopener"
+        >
+          Visit Website ↗
+        </a>
+      </div>
+
+    </div>
+
+    <p class="note">
+      More website projects will be added to this showcase.
+    </p>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="band" id="about">
+  <div class="w">
+
+    <div class="story">
+
+      <div>
+        <div class="tag">ABOUT OM TECHNOLOGY</div>
+
+        <h2>
+          Technology That <span class="gold">Moves You Forward</span>
+        </h2>
+
+        <p>
+          OM Technology focuses on building useful digital
+          solutions for businesses, creators and individuals.
+        </p>
+
+        <p>
+          From professional websites to AI-powered tools
+          and automation, our goal is to make technology
+          practical and accessible.
+        </p>
+
+        <a href="#contact" class="btn p">Start Your Project</a>
+      </div>
+
+      <div class="gal">
+        <div><i>🤖</i>AI Solutions</div>
+        <div><i>🌐</i>Web Design</div>
+        <div><i>⚙️</i>Automation</div>
+        <div><i>📱</i>App Development</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="w">
+
+    <div class="head">
+      <div class="tag">LET'S CONNECT</div>
+      <h2>Start Your <span class="gold">Project</span></h2>
+      <p>Have an idea? Let's discuss how we can build it.</p>
+    </div>
+
+    <div class="find">
+
+      <div class="card">
+        <h3>Contact Information</h3>
+
+        <p>📍 Shikohabad, Firozabad, India</p>
+        <p>📧 help.omtechnology@gmail.com</p>
+        <p>📱 +91 78148 63709</p>
+
+        <a class="btn p" id="contactWhatsApp"
+           target="_blank" rel="noopener">
+          Contact on WhatsApp
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>Why Choose Us?</h3>
+        <p>✓ Modern and responsive designs</p>
+        <p>✓ Business-focused solutions</p>
+        <p>✓ AI and automation services</p>
+        <p>✓ Custom website and app development</p>
+        <p>✓ Support for your digital projects</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="logo" style="justify-content:center">
+    OM <b>TECHNOLOGY</b>
+  </div>
+
+  <p>Build Smarter. Automate Better. Grow Faster.</p>
+
+  <p>© 2026 OM Technology. All rights reserved.</p>
+
+/* =================================
+   OM TECHNOLOGY - MAIN JAVASCRIPT
+================================= */
+
+// WhatsApp number: अपना असली नंबर डालें
+const WHATSAPP_NUMBER = "917814863709";
+
+// Mobile navigation
+const menuBtn = document.getElementById("mb");
+const navLinks = document.getElementById("navLinks");
+
+if (menuBtn && navLinks) {
+  menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+  });
+
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+    });
+  });
+}
+
+// Services data
+const services = [
+  {
+    icon: "🤖",
+    name: "AI Agent Development",
+    desc: "Smart AI assistants designed for business tasks.",
+    category: "ai"
+  },
+  {
+    icon: "🧠",
+    name: "AI Integration",
+    desc: "Bring powerful AI features into your applications.",
+    category: "ai"
+  },
+  {
+    icon: "💬",
+    name: "AI Chatbots",
+    desc: "Automated customer support and smart conversations.",
+    category: "bot"
+  },
+  {
+    icon: "📲",
+    name: "WhatsApp Automation",
+    desc: "Improve customer communication using automation.",
+    category: "auto"
+  },
+  {
+    icon: "⚙️",
+    name: "Business Automation",
+    desc: "Simplify repetitive business processes.",
+    category: "auto"
+  },
+  {
+    icon: "🔗",
+    name: "Workflow Automation",
+    desc: "Connect tools and automate daily workflows.",
+    category: "auto"
+  }
+];
+
+// Website and application services
+const webServices = [
+  {
+    icon: "🌐",
+    name: "Business Websites",
+    desc: "Modern websites for shops, companies and brands."
+  },
+  {
+    icon: "🏢",
+    name: "Corporate Websites",
+    desc: "Professional digital presence for organizations."
+  },
+  {
+    icon: "🛒",
+    name: "E-Commerce Websites",
+    desc: "Online stores with product and enquiry features."
+  },
+  {
+    icon: "📱",
+    name: "Mobile Applications",
+    desc: "Custom application experiences for your business."
+  },
+  {
+    icon: "🖥️",
+    name: "Web Applications",
+    desc: "Interactive web-based business systems."
+  },
+  {
+    icon: "🎨",
+    name: "UI/UX Design",
+    desc: "Clean, modern and user-friendly interfaces."
+  }
+];
+
+// Creative and learning services
+const creativeServices = [
+  {
+    icon: "🎬",
+    name: "AI Video Creation",
+    desc: "Creative video concepts and AI-assisted production."
+  },
+  {
+    icon: "🖼️",
+    name: "Graphic Design",
+    desc: "Visual designs for digital platforms."
+  },
+  {
+    icon: "🎮",
+    name: "Game Development",
+    desc: "Creative and interactive gaming experiences."
+  },
+  {
+    icon: "📚",
+    name: "Technology Learning",
+    desc: "Learn modern digital tools and technology."
+  }
+];
+
+// Enquiry list
+let enquiryItems = [];
+
+function updateCount() {
+  const count = document.getElementById("cnt");
+  if (count) count.textContent = enquiryItems.length;
+}
+
+function addEnquiry(name) {
+  if (!enquiryItems.includes(name)) {
+    enquiryItems.push(name);
+  }
+
+  updateCount();
+
+  alert(name + " added to your enquiry list!");
+}
+
+// Create service cards
+function createCards(items, targetId, showButton = true) {
+  const target = document.getElementById(targetId);
+
+  if (!target) return;
+
+  target.innerHTML = items.map(item => `
+    <div class="card">
+      <div class="ic">${item.icon}</div>
+
+      <h3>${item.name}</h3>
+
+      <p>${item.desc}</p>
+
+      ${showButton ? `
+        <button type="button"
+          onclick="addEnquiry('${item.name.replace(/'/g, "\\'")}')">
+          Enquire Now +
+        </button>
+      ` : ""}
+    </div>
+  `).join("");
+}
+
+createCards(services, "g1");
+createCards(webServices, "g2");
+createCards(creativeServices, "g3");
+
+// Service filters
+const filterButtons = document.querySelectorAll("#tabs button");
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+
+    filterButtons.forEach(btn => btn.classList.remove("on"));
+
+    button.classList.add("on");
+
+    const filter = button.dataset.f;
+
+    const filtered = filter === "all"
+      ? services
+      : services.filter(item => item.category === filter);
+
+    createCards(filtered, "g1");
+  });
+});
+
+// Enquiry button
+const enquiryButton = document.getElementById("openEnquiry");
+
+if (enquiryButton) {
+  enquiryButton.addEventListener("click", () => {
+
+    const message = enquiryItems.length
+      ? "Hello OM Technology! I am interested in these services:\n\n" +
+        enquiryItems.map(item => "• " + item).join("\n")
+      : "Hello OM Technology! I would like to know more about your services.";
+
+    const url = "https://wa.me/" +
+      WHATSAPP_NUMBER +
+      "?text=" +
+      encodeURIComponent(message);
+
+    if (WHATSAPP_NUMBER !== "917814863709") {
+      window.open(url, "_blank");
+    } else {
+      alert("Please add your real WhatsApp number in the JavaScript code first.");
+    }
+  });
+}
+
+// WhatsApp contact button
+const contactWhatsApp = document.getElementById("contactWhatsApp");
+
+if (contactWhatsApp) {
+  contactWhatsApp.href =
+    "https://wa.me/" +
+    WHATSAPP_NUMBER +
+    "?text=" +
+    encodeURIComponent(
+      "Hello OM Technology! I want to discuss a project."
+    );
+
+  contactWhatsApp.addEventListener("click", function(event) {
+    if (WHATSAPP_NUMBER === "917814863709") {
+      event.preventDefault();
+      alert("Please add your real WhatsApp number in the JavaScript code first.");
+    }
+  });
+}
+
+// Smooth scrolling
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", function(event) {
+
+    const id = this.getAttribute("href");
+
+    if (id === "#") return;
+
+    const section = document.querySelector(id);
+
+    if (section) {
+      event.preventDefault();
+
+      section.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+  });
+});
+
+// Welcome message in browser console
+console.log("OM Technology Website Loaded Successfully!");
+
+</script>
+
+</body>
+</html>
